@@ -19,37 +19,37 @@ const CLUBHOUSE_FACILITIES: ClubhouseAmenity[] = [
     description:
       "A grand double-height entrance lobby featuring modern wood accents, designer lighting, and comfortable waiting lounges for residents and visitors.",
     image: "/images/amenities/reception-lobby.jpg",
-    alt: "NEXHOUZ Sanctuary proposed clubhouse reception and waiting lounge",
+    alt: "NEXHOUZ Sanctuary clubhouse reception desk and welcoming lounge",
   },
   {
     name: "Cafeteria",
     category: "Dining & Social",
     description:
-      "Planned indoor and open-air café space with preparation kitchen, suited for casual conversations, refreshments, and community socializing.",
-    image: "/images/imgi_102_009.jpg",
-    alt: "NEXHOUZ Sanctuary planned cafeteria and clubhouse promenade",
+      "A modern cafeteria interior featuring dining tables, comfortable seating, a food-service counter, and warm ambient lighting for socializing.",
+    image: "/images/amenities/cafeteria.jpg",
+    alt: "NEXHOUZ Sanctuary modern cafeteria and dining lounge interior",
   },
   {
     name: "Banquet Hall",
     category: "Events & Celebrations",
     description:
-      "Expansive banquet hall with pre-function lobby and green rooms, designed to host festive occasions, family celebrations, and community events.",
+      "A luxury banquet hall with opulent chandeliers, formal dining tables, pre-function lobby, and green rooms suited for family celebrations.",
     image: "/images/amenities/grand-banquet-hall.jpg",
-    alt: "NEXHOUZ Sanctuary proposed grand banquet hall with crystal chandelier and formal dining",
+    alt: "NEXHOUZ Sanctuary grand banquet hall with chandeliers and event seating",
   },
   {
     name: "Swimming Pool",
     category: "Aquatic Recreation",
     description:
-      "Resort-style outdoor swimming pool accompanied by an expansive sun deck, submerged lounger platforms, and landscaped privacy borders.",
-    image: "/images/imgi_117_012.jpg",
-    alt: "NEXHOUZ Sanctuary outdoor swimming pool and sun deck render",
+      "A sparkling outdoor swimming pool featuring crystal-blue water, expansive pool deck, loungers, poolside landscaping, and children's splash area.",
+    image: "/images/amenities/swimming-pool.jpg",
+    alt: "NEXHOUZ Sanctuary outdoor swimming pool with blue water and pool deck loungers",
   },
   {
     name: "Indoor Games",
     category: "Recreation & Sports",
     description:
-      "A dedicated indoor games arena equipped with championship billiards/pool tables, table tennis, foosball, and spectator seating.",
+      "A dedicated indoor games arena equipped with championship billiards/pool tables, table tennis, foosball, and viewing lounges.",
     image: "/images/amenities/indoor-games-room.jpg",
     alt: "NEXHOUZ Sanctuary indoor recreation hall with pool table and table tennis",
   },
@@ -57,33 +57,33 @@ const CLUBHOUSE_FACILITIES: ClubhouseAmenity[] = [
     name: "Yoga & Meditation",
     category: "Mindfulness & Wellness",
     description:
-      "A tranquil, sunlit wellness studio designed for yoga, meditation, breathwork, and quiet contemplation surrounded by serene nature.",
+      "A peaceful yoga studio featuring wooden floors, yoga mats, gentle natural lighting, and indoor greenery for quiet mindfulness and wellness.",
     image: "/images/amenities/yoga-meditation.jpg",
-    alt: "NEXHOUZ Sanctuary proposed yoga and meditation studio",
+    alt: "NEXHOUZ Sanctuary tranquil yoga and meditation studio with yoga mats",
   },
   {
     name: "Gymnasium",
     category: "Health & Fitness",
     description:
-      "Comprehensive fitness centre featuring cardiovascular machines, strength training stations, free weights, and floor-to-ceiling glass views.",
+      "A professional fitness centre showing cardiovascular treadmills, resistance exercise machines, free weights, and panoramic window views.",
     image: "/images/amenities/fitness-centre-gym.jpg",
-    alt: "NEXHOUZ Sanctuary panoramic gym and fitness centre with modern workout equipment",
+    alt: "NEXHOUZ Sanctuary modern gym showing fitness equipment and treadmills",
   },
   {
     name: "Guest Rooms",
     category: "Hospitality & Stay",
     description:
-      "Comfortably appointed guest accommodation rooms within the clubhouse for visiting friends and family members.",
-    image: "/images/imgi_137_016.jpg",
-    alt: "NEXHOUZ Sanctuary proposed clubhouse guest accommodation perspective",
+      "Premium guest bedrooms appointed with comfortable beds, elegant interiors, bedside lighting, and windows for visiting friends and family.",
+    image: "/images/amenities/guest-room.jpg",
+    alt: "NEXHOUZ Sanctuary premium guest bedroom with comfortable bed and bedside lighting",
   },
   {
     name: "Outdoor Seating",
     category: "Open Air & Leisure",
     description:
-      "Landscaped open-air plaza with shaded sit-out benches, amphitheater seating steps, and tree-lined promenades surrounding the clubhouse.",
-    image: "/images/imgi_122_013.jpg",
-    alt: "NEXHOUZ Sanctuary central landscaped plaza and outdoor seating steps",
+      "An outdoor garden terrace lounge with comfortable armchairs, patio tables, manicured greenery, and serene landscaped surroundings.",
+    image: "/images/amenities/outdoor-seating.jpg",
+    alt: "NEXHOUZ Sanctuary landscaped outdoor garden lounge with comfortable seating and greenery",
   },
 ];
 
@@ -105,7 +105,7 @@ export default function Amenities() {
             CLUBHOUSE <span className="italic text-[#B28A42]">AMENITIES</span>
           </h2>
           <p className="section-body max-w-3xl mx-auto mt-4">
-            The proposed NEXHOUZ Sanctuary Clubhouse is designed as a multi-faceted community hub for wellness, leisure, dining, and social gatherings as detailed in the project architectural drawings.
+            Explore the planned lifestyle amenities at the NEXHOUZ Sanctuary Clubhouse. Each facility has been curated according to the official project architectural drawings to support wellness, leisure, dining, and social connection.
           </p>
           <div className="inline-flex items-center gap-2 mt-4 px-4 py-1.5 rounded-full bg-white border border-[#A8B19A]/40 text-[#123D2C] text-xs font-manrope font-semibold shadow-xs">
             <Sparkles size={13} className="text-[#B28A42]" />
@@ -113,7 +113,7 @@ export default function Amenities() {
           </div>
         </motion.div>
 
-        {/* 9 Clean Amenity Cards Grid (Organized strictly by amenity name without floor labels) */}
+        {/* 9 Verified Amenity Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {CLUBHOUSE_FACILITIES.map((facility, i) => (
             <motion.div
@@ -135,12 +135,12 @@ export default function Amenities() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                   {/* Category Pill */}
-                  <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3.5 py-1 rounded-full text-[11px] font-manrope font-semibold text-[#123D2C] uppercase shadow-xs">
+                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1 rounded-full text-[11px] font-manrope font-bold text-[#123D2C] uppercase shadow-xs">
                     {facility.category}
                   </div>
-                  {/* Architectural Render Tag */}
-                  <div className="absolute bottom-4 right-4 bg-[#123D2C]/90 backdrop-blur-xs text-[#F8F7F1] px-3 py-1 rounded-full text-[10px] font-manrope uppercase tracking-wider">
-                    Architectural Visualization
+                  {/* Required Clear Label: ARCHITECTURAL VISUALIZATION */}
+                  <div className="absolute bottom-4 right-4 bg-[#123D2C]/90 backdrop-blur-xs text-[#F8F7F1] px-3 py-1 rounded-full text-[10px] font-manrope font-semibold uppercase tracking-wider">
+                    ARCHITECTURAL VISUALIZATION
                   </div>
                 </div>
 

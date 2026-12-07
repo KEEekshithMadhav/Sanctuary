@@ -34,8 +34,19 @@ const INITIAL_FORM: FormData = {
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
+function cleanIndianMobile(raw: string): string {
+  let digits = raw.replace(/\D/g, "");
+  if (digits.length === 12 && digits.startsWith("91")) {
+    digits = digits.slice(2);
+  } else if (digits.length === 11 && digits.startsWith("0")) {
+    digits = digits.slice(1);
+  }
+  return digits;
+}
+
 function validateIndianMobile(mobile: string): boolean {
-  return /^[6-9]\d{9}$/.test(mobile.replace(/\s+/g, "").replace(/^(\+91|91)/, ""));
+  const digits = cleanIndianMobile(mobile);
+  return /^[6-9]\d{9}$/.test(digits);
 }
 
 export default function EnquirySection() {
@@ -43,6 +54,7 @@ export default function EnquirySection() {
   const [errors, setErrors] = useState<Partial<FormData>>({});
   const [status, setStatus] = useState<FormStatus>("idle");
   const [errorMessage, setErrorMessage] = useState("");
+  const [submittedLeadId, setSubmittedLeadId] = useState("");
 
   const validate = (): boolean => {
     const newErrors: Partial<FormData> = {};
@@ -67,6 +79,7 @@ export default function EnquirySection() {
 
   const handleSubmit = async (e: React.FormEvent, type: "callback" | "visit") => {
     e.preventDefault();
+    if (status === "loading") return;
     if (!validate()) return;
 
     setStatus("loading");
@@ -77,20 +90,35 @@ export default function EnquirySection() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          ...form,
+          fullName: form.name.trim(),
+          mobileNumber: cleanIndianMobile(form.mobile),
+          emailAddress: form.email.trim(),
+          preferredPlotSize: form.plotSize.trim(),
+          budgetRange: form.budget.trim(),
+          enquiryType: form.enquiryType.trim(),
+          questionsOrRequirements: form.message.trim(),
           enquirySubType: type === "visit" ? "Site Visit Booking" : "Callback Request",
-          source: "Website Enquiry Desk",
           project: "NEXHOUZ Sanctuary",
-          timestamp: new Date().toISOString(),
+          source: "Website Enquiry Desk",
         }),
       });
 
-      if (!response.ok) throw new Error("Submission failed");
+      const result = await response.json().catch(() => null);
+
+      if (!response.ok || !result?.success) {
+        throw new Error(
+          result?.error ||
+          "Could not save enquiry to Google Sheets. Please contact our desk directly via Call or WhatsApp."
+        );
+      }
+
+      setSubmittedLeadId(result.leadId || "");
       setStatus("success");
       setForm(INITIAL_FORM);
-    } catch (err) {
+    } catch (err: any) {
       setStatus("error");
       setErrorMessage(
+        err?.message ||
         "There was an error submitting your enquiry. Please reach our official lines directly via Call or WhatsApp."
       );
     }
@@ -211,6 +239,12 @@ export default function EnquirySection() {
                 <h3 className="font-cormorant text-3xl text-[#123D2C] font-semibold">
                   Enquiry Received Successfully
                 </h3>
+                {submittedLeadId && (
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFEEE5] border border-[#A8B19A]/40 text-[#123D2C] font-manrope text-xs font-semibold">
+                    <span>Lead Reference ID:</span>
+                    <span className="text-[#B28A42] font-bold tracking-wide">{submittedLeadId}</span>
+                  </div>
+                )}
                 <p className="font-manrope text-sm text-[#4A514B] max-w-md">
                   Thank you for your interest in NEXHOUZ Sanctuary. Our dedicated sales advisor will connect with you promptly.
                 </p>

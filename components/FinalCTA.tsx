@@ -21,13 +21,15 @@ export default function FinalCTA() {
           className="relative rounded-[3rem] overflow-hidden bg-[#123D2C] text-[#F8F7F1] p-10 sm:p-16 lg:p-20 shadow-2xl border-4 border-white"
         >
           {/* Background architectural image with deep green overlay */}
-          <div className="absolute inset-0 z-0">
-            <Image
-              src="/images/sanctuary-location-map.jpg"
-              alt="NEXHOUZ Sanctuary Shankarpally Lifestyle Atmosphere"
-              fill
-              className="object-cover opacity-20 mix-blend-overlay"
-            />
+          <div className="absolute inset-0 z-0 overflow-hidden">
+            <div className="relative w-full h-full">
+              <Image
+                src="/images/sanctuary-location-map.jpg"
+                alt="NEXHOUZ Sanctuary Shankarpally Lifestyle Atmosphere"
+                fill
+                className="object-cover opacity-20 mix-blend-overlay"
+              />
+            </div>
             <div className="absolute inset-0 bg-gradient-to-r from-[#123D2C] via-[#123D2C]/90 to-[#0C3325]/85" />
           </div>
 

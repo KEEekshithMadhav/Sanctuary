@@ -38,7 +38,7 @@ export default function Clubhouse() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="relative h-96 md:h-[540px] mb-16 overflow-hidden border border-sanctuary-gold/40 shadow-2xl"
+          className="relative w-full h-96 md:h-[540px] mb-16 overflow-hidden border border-sanctuary-gold/40 shadow-2xl"
         >
           <Image
             src="/images/imgi_102_009.jpg"
@@ -159,7 +159,7 @@ export default function Clubhouse() {
                 transition={{ duration: 0.6, delay: i * 0.1 }}
                 className="relative group overflow-hidden border border-sanctuary-gold/30 bg-sanctuary-green-dark"
               >
-                <div className="relative h-64 overflow-hidden">
+                <div className="relative w-full h-64 overflow-hidden">
                   <Image
                     src={item.src}
                     alt={item.title}

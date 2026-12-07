@@ -77,7 +77,7 @@ export default function Investment() {
             transition={{ duration: 0.8 }}
             className="grid grid-cols-2 gap-4"
           >
-            <div className="relative h-72 overflow-hidden col-span-2">
+            <div className="relative w-full h-72 overflow-hidden col-span-2">
               <Image
                 src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80"
                 alt="Shankarpally growth corridor"
@@ -90,7 +90,7 @@ export default function Investment() {
                 WESTERN HYDERABAD GROWTH CORRIDOR
               </div>
             </div>
-            <div className="relative h-48 overflow-hidden">
+            <div className="relative w-full h-48 overflow-hidden">
               <Image
                 src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=400&q=80"
                 alt="Educational institutions nearby"
@@ -100,7 +100,7 @@ export default function Investment() {
               />
               <div className="absolute inset-0 bg-sanctuary-green opacity-20" />
             </div>
-            <div className="relative h-48 overflow-hidden">
+            <div className="relative w-full h-48 overflow-hidden">
               <Image
                 src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=400&q=80"
                 alt="Planned residential development"

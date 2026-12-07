@@ -38,7 +38,7 @@ export default function ProjectIntro() {
             variants={fadeUp}
           >
             <div className="relative">
-              <div className="relative h-[440px] md:h-[540px] overflow-hidden shadow-2xl border border-sanctuary-gold/30">
+              <div className="relative w-full h-[440px] md:h-[540px] overflow-hidden shadow-2xl border border-sanctuary-gold/30">
                 <Image
                   src="/images/sanctuary-location-map.jpg"
                   alt="NEXHOUZ Sanctuary Grand Entrance Archway and Security Plaza"
@@ -145,7 +145,7 @@ export default function ProjectIntro() {
               transition={{ duration: 0.7, delay: i * 0.15 }}
               className="relative group overflow-hidden border border-sanctuary-gold/30 bg-white"
             >
-              <div className="relative h-72 overflow-hidden">
+              <div className="relative w-full h-72 overflow-hidden">
                 <Image
                   src={img.src}
                   alt={img.alt}
