@@ -5,16 +5,16 @@ import { MapPin, Clock, Train, GraduationCap, Compass, Building, Cpu, ExternalLi
 import { CONNECTIVITY, PROJECT } from "@/lib/project-data";
 
 const ICON_MAP: Record<string, React.ReactNode> = {
-  train: <Train size={18} className="text-[#123D2C]" />,
-  graduation: <GraduationCap size={18} className="text-[#123D2C]" />,
-  road: <Compass size={18} className="text-[#123D2C]" />,
-  building: <Building size={18} className="text-[#123D2C]" />,
-  tech: <Cpu size={18} className="text-[#123D2C]" />,
+  train: <Train size={18} className="text-[#CD1E27]" />,
+  graduation: <GraduationCap size={18} className="text-[#CD1E27]" />,
+  road: <Compass size={18} className="text-[#CD1E27]" />,
+  building: <Building size={18} className="text-[#CD1E27]" />,
+  tech: <Cpu size={18} className="text-[#CD1E27]" />,
 };
 
 export default function Location() {
   return (
-    <section id="location" className="py-24 md:py-32 bg-[#EFEEE5]">
+    <section id="location" className="py-24 md:py-32 bg-[#F3F0EF]">
       <div className="container-sanctuary">
         {/* Header */}
         <motion.div
@@ -25,12 +25,12 @@ export default function Location() {
           className="text-center mb-16"
         >
           <span className="section-label mb-3 block">LOCATION & ACCESSIBILITY</span>
-          <div className="w-12 h-0.5 bg-[#B28A42] mx-auto mb-6" />
+          <div className="w-12 h-0.5 bg-[#CD1E27] mx-auto mb-6" />
           <h2 className="section-title max-w-3xl mx-auto">
-            Connected to <span className="italic text-[#B28A42]">What Matters.</span>
+            Connected to <span className="italic text-[#CD1E27]">What Matters.</span>
           </h2>
-          <div className="inline-flex items-center gap-2 mt-4 px-4 py-1.5 rounded-full bg-white border border-[#A8B19A]/40 text-[#123D2C] text-xs font-manrope font-medium shadow-xs">
-            <MapPin size={14} className="text-[#B28A42]" />
+          <div className="inline-flex items-center gap-2 mt-4 px-4 py-1.5 rounded-full bg-white border border-[#D6CECE]/60 text-[#161618] text-xs font-manrope font-medium shadow-xs">
+            <MapPin size={14} className="text-[#CD1E27]" />
             <span>Julkal, Shankarpally, West Hyderabad, Telangana</span>
           </div>
         </motion.div>
@@ -46,13 +46,13 @@ export default function Location() {
             transition={{ duration: 0.8 }}
             className="lg:col-span-6 flex flex-col items-start"
           >
-            <span className="font-manrope text-xs font-bold text-[#B28A42] tracking-widest uppercase mb-2">
+            <span className="font-manrope text-xs font-bold text-[#CD1E27] tracking-widest uppercase mb-2">
               PRIME CORRIDOR CONNECTIVITY
             </span>
-            <h3 className="font-cormorant text-3xl sm:text-4xl text-[#123D2C] font-semibold mb-4 leading-tight">
+            <h3 className="font-cormorant text-3xl sm:text-4xl text-[#161618] font-semibold mb-4 leading-tight">
               Rapid Transit to Hyderabad&apos;s Leading Tech & Educational Hubs
             </h3>
-            <p className="font-manrope text-sm text-[#4A514B] leading-relaxed mb-6 font-light">
+            <p className="font-manrope text-sm text-[#555358] leading-relaxed mb-6 font-light">
               Situated in Julkal, Shankarpally, Sanctuary is strategically linked to Outer Ring Road (ORR), Shankarpally railway junction, and Hyderabad&apos;s primary employment nodes while preserving unpolluted greenery.
             </p>
 
@@ -61,20 +61,20 @@ export default function Location() {
               {CONNECTIVITY.map((item) => (
                 <div
                   key={item.destination}
-                  className="bg-white rounded-2xl p-4 border border-[#A8B19A]/30 flex items-center justify-between shadow-xs hover:border-[#123D2C] transition-colors"
+                  className="bg-white rounded-2xl p-4 border border-[#D6CECE]/60 flex items-center justify-between shadow-xs hover:border-[#CD1E27] transition-colors"
                 >
                   <div className="flex items-center gap-3.5">
-                    <div className="w-10 h-10 rounded-xl bg-[#EFEEE5] flex items-center justify-center flex-shrink-0">
-                      {ICON_MAP[item.icon] || <MapPin size={18} className="text-[#123D2C]" />}
+                    <div className="w-10 h-10 rounded-xl bg-[#F3F0EF] flex items-center justify-center flex-shrink-0">
+                      {ICON_MAP[item.icon] || <MapPin size={18} className="text-[#CD1E27]" />}
                     </div>
-                    <span className="font-manrope text-sm font-medium text-[#252A26]">
+                    <span className="font-manrope text-sm font-medium text-[#1F1F23]">
                       {item.destination}
                     </span>
                   </div>
 
-                  <div className="flex items-center gap-1.5 pl-4 border-l border-[#EFEEE5]">
-                    <Clock size={13} className="text-[#B28A42]" />
-                    <span className="font-cormorant text-xl font-bold text-[#123D2C]">
+                  <div className="flex items-center gap-1.5 pl-4 border-l border-[#F3F0EF]">
+                    <Clock size={13} className="text-[#CD1E27]" />
+                    <span className="font-cormorant text-xl font-bold text-[#161618]">
                       {item.time}
                     </span>
                   </div>
@@ -103,7 +103,7 @@ export default function Location() {
               </a>
             </div>
 
-            <span className="font-manrope text-[11px] text-[#A8B19A] mt-3 block">
+            <span className="font-manrope text-[11px] text-[#555358]/70 mt-3 block">
               * Travel times are approximate and subject to traffic conditions.
             </span>
           </motion.div>
@@ -132,14 +132,14 @@ export default function Location() {
               {/* Floating map banner */}
               <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-white shadow-lg flex items-center justify-between">
                 <div>
-                  <span className="font-manrope text-[10px] font-bold text-[#B28A42] uppercase tracking-wider block">
+                  <span className="font-manrope text-[10px] font-bold text-[#CD1E27] uppercase tracking-wider block">
                     SANCTUARY PLOTS
                   </span>
-                  <span className="font-cormorant text-xl text-[#123D2C] font-semibold block">
+                  <span className="font-cormorant text-xl text-[#161618] font-semibold block">
                     Julkal Village, Shankarpally
                   </span>
                 </div>
-                <div className="px-3 py-1 rounded-full bg-[#123D2C] text-[#F8F7F1] text-[11px] font-manrope">
+                <div className="px-3 py-1 rounded-full bg-[#161618] text-white text-[11px] font-manrope">
                   West Hyderabad
                 </div>
               </div>

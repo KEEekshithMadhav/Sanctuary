@@ -125,7 +125,7 @@ export default function EnquirySection() {
   };
 
   return (
-    <section id="enquiry" className="py-24 md:py-32 bg-[#F8F7F1]">
+    <section id="enquiry" className="py-24 md:py-32 bg-[#FAFAFA]">
       <div className="container-sanctuary">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           
@@ -138,11 +138,11 @@ export default function EnquirySection() {
             className="lg:col-span-5 flex flex-col items-start"
           >
             <span className="section-label mb-3">CONNECT WITH SANCTUARY</span>
-            <div className="w-12 h-0.5 bg-[#B28A42] mb-6" />
+            <div className="w-12 h-0.5 bg-[#CD1E27] mb-6" />
 
             <h2 className="section-title mb-6">
               Your Future Address{" "}
-              <span className="italic text-[#B28A42]">Starts Here.</span>
+              <span className="italic text-[#CD1E27]">Starts Here.</span>
             </h2>
 
             <p className="section-body mb-8">
@@ -152,22 +152,22 @@ export default function EnquirySection() {
             {/* Official Support Cards with Clean Sans-Serif Typography */}
             <div className="flex flex-col gap-4 w-full mb-8">
               {/* Primary Sales Desk */}
-              <div className="p-5 rounded-3xl bg-white border border-[#A8B19A]/30 shadow-xs">
+              <div className="p-5 rounded-3xl bg-white border border-[#D6CECE]/60 shadow-xs">
                 <div className="flex items-center justify-between mb-2">
-                  <span className="font-manrope text-[11px] font-bold text-[#B28A42] uppercase tracking-[0.18em]">
+                  <span className="font-manrope text-[11px] font-bold text-[#CD1E27] uppercase tracking-[0.18em]">
                     PRIMARY SALES DESK
                   </span>
                   <span className="w-2 h-2 rounded-full bg-emerald-600" />
                 </div>
                 
-                <div className="font-manrope text-xl sm:text-2xl font-bold tracking-wide text-[#123D2C] mb-3">
+                <div className="font-manrope text-xl sm:text-2xl font-bold tracking-wide text-[#161618] mb-3">
                   +91 8501878585
                 </div>
 
-                <div className="flex items-center gap-3 pt-3 border-t border-[#EFEEE5]">
+                <div className="flex items-center gap-3 pt-3 border-t border-[#F3F0EF]">
                   <a
                     href="tel:+918501878585"
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#123D2C] text-[#F8F7F1] font-manrope text-xs font-semibold hover:bg-[#0C3325] transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#CD1E27] text-white font-manrope text-xs font-semibold hover:bg-[#A3151D] transition-colors"
                   >
                     <Phone size={13} />
                     <span>Call Desk</span>
@@ -176,31 +176,31 @@ export default function EnquirySection() {
                     href="https://wa.me/918501878585"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#EFEEE5] text-[#123D2C] font-manrope text-xs font-semibold hover:bg-[#A8B19A]/30 transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#F3F0EF] text-[#161618] font-manrope text-xs font-semibold hover:bg-[#E6E1DF] transition-colors"
                   >
-                    <MessageCircle size={13} className="text-emerald-700" />
+                    <MessageCircle size={13} className="text-[#CD1E27]" />
                     <span>WhatsApp</span>
                   </a>
                 </div>
               </div>
 
               {/* Secondary Contact */}
-              <div className="p-5 rounded-3xl bg-white border border-[#A8B19A]/30 shadow-xs">
+              <div className="p-5 rounded-3xl bg-white border border-[#D6CECE]/60 shadow-xs">
                 <div className="flex items-center justify-between mb-2">
-                  <span className="font-manrope text-[11px] font-bold text-[#B28A42] uppercase tracking-[0.18em]">
+                  <span className="font-manrope text-[11px] font-bold text-[#CD1E27] uppercase tracking-[0.18em]">
                     SECONDARY CONTACT
                   </span>
                   <span className="w-2 h-2 rounded-full bg-emerald-600" />
                 </div>
 
-                <div className="font-manrope text-xl sm:text-2xl font-bold tracking-wide text-[#123D2C] mb-3">
+                <div className="font-manrope text-xl sm:text-2xl font-bold tracking-wide text-[#161618] mb-3">
                   +91 9885858529
                 </div>
 
-                <div className="flex items-center gap-3 pt-3 border-t border-[#EFEEE5]">
+                <div className="flex items-center gap-3 pt-3 border-t border-[#F3F0EF]">
                   <a
                     href="tel:+919885858529"
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#123D2C] text-[#F8F7F1] font-manrope text-xs font-semibold hover:bg-[#0C3325] transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#161618] text-white font-manrope text-xs font-semibold hover:bg-[#0B0B0D] transition-colors"
                   >
                     <Phone size={13} />
                     <span>Call Team</span>
@@ -209,17 +209,17 @@ export default function EnquirySection() {
                     href="https://wa.me/919885858529"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#EFEEE5] text-[#123D2C] font-manrope text-xs font-semibold hover:bg-[#A8B19A]/30 transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#F3F0EF] text-[#161618] font-manrope text-xs font-semibold hover:bg-[#E6E1DF] transition-colors"
                   >
-                    <MessageCircle size={13} className="text-emerald-700" />
+                    <MessageCircle size={13} className="text-[#CD1E27]" />
                     <span>WhatsApp</span>
                   </a>
                 </div>
               </div>
             </div>
 
-            <div className="p-5 rounded-2xl bg-[#EFEEE5] w-full text-xs font-manrope text-[#4A514B]">
-              <strong className="text-[#123D2C]">TG RERA Registration:</strong> P01100010026. Verified project details available on the Telangana State Real Estate Regulatory Authority portal.
+            <div className="p-5 rounded-2xl bg-[#F3F0EF] w-full text-xs font-manrope text-[#555358]">
+              <strong className="text-[#161618]">TG RERA Registration:</strong> P01100010026. Verified project details available on the Telangana State Real Estate Regulatory Authority portal.
             </div>
           </motion.div>
 
@@ -229,23 +229,23 @@ export default function EnquirySection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-[#A8B19A]/30 w-full"
+            className="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-[#D6CECE]/60 w-full"
           >
             {status === "success" ? (
               <div className="flex flex-col items-center text-center py-12 gap-4">
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
                   <CheckCircle size={36} />
                 </div>
-                <h3 className="font-cormorant text-3xl text-[#123D2C] font-semibold">
+                <h3 className="font-cormorant text-3xl text-[#161618] font-semibold">
                   Enquiry Received Successfully
                 </h3>
                 {submittedLeadId && (
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFEEE5] border border-[#A8B19A]/40 text-[#123D2C] font-manrope text-xs font-semibold">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F3F0EF] border border-[#D6CECE]/60 text-[#161618] font-manrope text-xs font-semibold">
                     <span>Lead Reference ID:</span>
-                    <span className="text-[#B28A42] font-bold tracking-wide">{submittedLeadId}</span>
+                    <span className="text-[#CD1E27] font-bold tracking-wide">{submittedLeadId}</span>
                   </div>
                 )}
-                <p className="font-manrope text-sm text-[#4A514B] max-w-md">
+                <p className="font-manrope text-sm text-[#555358] max-w-md">
                   Thank you for your interest in NEXHOUZ Sanctuary. Our dedicated sales advisor will connect with you promptly.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 mt-4">
@@ -268,18 +268,18 @@ export default function EnquirySection() {
             ) : (
               <form onSubmit={(e) => handleSubmit(e, "callback")} noValidate className="flex flex-col gap-5">
                 <div>
-                  <h3 className="font-cormorant text-3xl text-[#123D2C] font-semibold">
+                  <h3 className="font-cormorant text-3xl text-[#161618] font-semibold">
                     Request Plot Availability & Pricing
                   </h3>
-                  <p className="font-manrope text-xs text-[#4A514B] mt-1 font-light">
+                  <p className="font-manrope text-xs text-[#555358] mt-1 font-light">
                     Fill out the form below to receive official brochures, live inventory, and site visit schedules.
                   </p>
                 </div>
 
                 {/* Full Name */}
                 <div>
-                  <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
-                    Full Name <span className="text-red-500">*</span>
+                  <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
+                    Full Name <span className="text-[#CD1E27]">*</span>
                   </label>
                   <input
                     type="text"
@@ -287,18 +287,18 @@ export default function EnquirySection() {
                     value={form.name}
                     onChange={handleChange}
                     placeholder="e.g. Rajesh Kumar"
-                    className={`w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border transition-colors focus:outline-none focus:border-[#123D2C] ${
-                      errors.name ? "border-red-400" : "border-[#EFEEE5]"
+                    className={`w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border transition-colors focus:outline-none focus:border-[#CD1E27] ${
+                      errors.name ? "border-red-500" : "border-[#E6E1DF]"
                     }`}
                   />
-                  {errors.name && <p className="text-red-500 text-xs mt-1 font-manrope">{errors.name}</p>}
+                  {errors.name && <p className="text-[#CD1E27] text-xs mt-1 font-manrope">{errors.name}</p>}
                 </div>
 
                 {/* Mobile & Email */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
-                      Mobile Number <span className="text-red-500">*</span>
+                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
+                      Mobile Number <span className="text-[#CD1E27]">*</span>
                     </label>
                     <input
                       type="tel"
@@ -306,15 +306,15 @@ export default function EnquirySection() {
                       value={form.mobile}
                       onChange={handleChange}
                       placeholder="+91 98765 43210"
-                      className={`w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border transition-colors focus:outline-none focus:border-[#123D2C] ${
-                        errors.mobile ? "border-red-400" : "border-[#EFEEE5]"
+                      className={`w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border transition-colors focus:outline-none focus:border-[#CD1E27] ${
+                        errors.mobile ? "border-red-500" : "border-[#E6E1DF]"
                       }`}
                     />
-                    {errors.mobile && <p className="text-red-500 text-xs mt-1 font-manrope">{errors.mobile}</p>}
+                    {errors.mobile && <p className="text-[#CD1E27] text-xs mt-1 font-manrope">{errors.mobile}</p>}
                   </div>
 
                   <div>
-                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
+                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
                       Email Address
                     </label>
                     <input
@@ -323,25 +323,25 @@ export default function EnquirySection() {
                       value={form.email}
                       onChange={handleChange}
                       placeholder="rajesh@example.com"
-                      className={`w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border transition-colors focus:outline-none focus:border-[#123D2C] ${
-                        errors.email ? "border-red-400" : "border-[#EFEEE5]"
+                      className={`w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border transition-colors focus:outline-none focus:border-[#CD1E27] ${
+                        errors.email ? "border-red-500" : "border-[#E6E1DF]"
                       }`}
                     />
-                    {errors.email && <p className="text-red-500 text-xs mt-1 font-manrope">{errors.email}</p>}
+                    {errors.email && <p className="text-[#CD1E27] text-xs mt-1 font-manrope">{errors.email}</p>}
                   </div>
                 </div>
 
                 {/* Plot Size & Budget */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
+                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
                       Preferred Plot Size
                     </label>
                     <select
                       name="plotSize"
                       value={form.plotSize}
                       onChange={handleChange}
-                      className="w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border border-[#EFEEE5] focus:outline-none focus:border-[#123D2C]"
+                      className="w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border border-[#E6E1DF] focus:outline-none focus:border-[#CD1E27]"
                     >
                       <option value="">Select Plot Size</option>
                       {PLOT_SIZES.map((size) => (
@@ -353,14 +353,14 @@ export default function EnquirySection() {
                   </div>
 
                   <div>
-                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
+                    <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
                       Budget Range
                     </label>
                     <select
                       name="budget"
                       value={form.budget}
                       onChange={handleChange}
-                      className="w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border border-[#EFEEE5] focus:outline-none focus:border-[#123D2C]"
+                      className="w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border border-[#E6E1DF] focus:outline-none focus:border-[#CD1E27]"
                     >
                       <option value="">Select Budget</option>
                       {BUDGET_RANGES.map((budget) => (
@@ -374,14 +374,14 @@ export default function EnquirySection() {
 
                 {/* Enquiry Type */}
                 <div>
-                  <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
-                    Enquiry Type <span className="text-red-500">*</span>
+                  <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
+                    Enquiry Type <span className="text-[#CD1E27]">*</span>
                   </label>
                   <select
                     name="enquiryType"
                     value={form.enquiryType}
                     onChange={handleChange}
-                    className="w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border border-[#EFEEE5] focus:outline-none focus:border-[#123D2C]"
+                    className="w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border border-[#E6E1DF] focus:outline-none focus:border-[#CD1E27]"
                   >
                     {ENQUIRY_TYPES.map((type) => (
                       <option key={type} value={type}>
@@ -393,7 +393,7 @@ export default function EnquirySection() {
 
                 {/* Message */}
                 <div>
-                  <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#123D2C] block mb-1.5">
+                  <label className="font-manrope text-[11px] font-bold uppercase tracking-wider text-[#161618] block mb-1.5">
                     Questions or Specific Requirements
                   </label>
                   <textarea
@@ -402,7 +402,7 @@ export default function EnquirySection() {
                     onChange={handleChange}
                     rows={3}
                     placeholder="Tell us what you are looking for..."
-                    className="w-full bg-[#F8F7F1] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#252A26] border border-[#EFEEE5] focus:outline-none focus:border-[#123D2C] resize-none"
+                    className="w-full bg-[#FAFAFA] rounded-2xl px-5 py-3.5 font-manrope text-sm text-[#1F1F23] border border-[#E6E1DF] focus:outline-none focus:border-[#CD1E27] resize-none"
                   />
                 </div>
 
@@ -444,7 +444,7 @@ export default function EnquirySection() {
                   </button>
                 </div>
 
-                <p className="font-manrope text-[11px] text-[#A8B19A] text-center mt-1">
+                <p className="font-manrope text-[11px] text-[#555358]/70 text-center mt-1">
                   We respect your privacy. Your information is securely handled and never shared.
                 </p>
               </form>

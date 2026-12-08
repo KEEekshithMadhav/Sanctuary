@@ -1,20 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-sage: #A8B19A;
-  --color-sage-light: #C2C9B8;
-  --color-sage-dark: #8F9A7F;
-  --color-forest: #123D2C;
-  --color-forest-light: #1A523C;
-  --color-deep-green: #0C3325;
-  --color-warm-ivory: #F8F7F1;
-  --color-cream: #EFEEE5;
-  --color-cream-dark: #E4E2D5;
-  --color-champagne-gold: #B28A42;
-  --color-champagne-gold-light: #C9A45B;
-  --color-charcoal: #252A26;
-  --color-charcoal-light: #4A514B;
+  --color-crimson: #CD1E27;
+  --color-crimson-light: #E03A42;
+  --color-crimson-dark: #A3151D;
+  --color-obsidian: #161618;
+  --color-obsidian-light: #232327;
+  --color-obsidian-deep: #0B0B0D;
+  --color-warm-ivory: #FAFAFA;
+  --color-cream: #F3F0EF;
+  --color-cream-dark: #E6E1DF;
+  --color-stone: #D6CECE;
+  --color-charcoal: #1F1F23;
+  --color-charcoal-light: #555358;
   --color-white: #FFFFFF;
+
+  --color-sanctuary-green: #161618;
+  --color-sanctuary-green-dark: #0B0B0D;
+  --color-sanctuary-green-light: #232327;
+  --color-sanctuary-gold: #CD1E27;
+  --color-sanctuary-gold-dark: #A3151D;
+  --color-sanctuary-cream: #FAFAFA;
+  --color-sanctuary-beige: #F3F0EF;
+  --color-sanctuary-charcoal: #1F1F23;
+  --color-sanctuary-charcoal-light: #555358;
 
   --font-cormorant: var(--font-cormorant);
   --font-manrope: var(--font-manrope);
@@ -34,8 +43,8 @@
   }
 
   body {
-    background-color: #F8F7F1;
-    color: #252A26;
+    background-color: #FAFAFA;
+    color: #1F1F23;
     font-family: var(--font-manrope), system-ui, sans-serif;
   }
 
@@ -46,41 +55,45 @@
   h5,
   h6 {
     font-family: var(--font-cormorant), Georgia, serif;
-    color: #123D2C;
+    color: #161618;
   }
 }
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 bg-[#123D2C] text-[#F8F7F1] font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#0C3325] hover:shadow-lg hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap bg-[#CD1E27] text-white font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#A3151D] hover:shadow-lg hover:-translate-y-0.5;
   }
 
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 bg-[#B28A42] text-[#F8F7F1] font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#967332] hover:shadow-lg hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap bg-[#CD1E27] text-white font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#A3151D] hover:shadow-lg hover:-translate-y-0.5;
   }
 
   .btn-outline-forest {
-    @apply inline-flex items-center justify-center gap-2 border border-[#123D2C] text-[#123D2C] font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#123D2C] hover:text-[#F8F7F1] hover:shadow-md hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap border border-[#161618] text-[#161618] font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#161618] hover:text-white hover:shadow-md hover:-translate-y-0.5;
   }
 
   .btn-outline-white {
-    @apply inline-flex items-center justify-center gap-2 border border-[#F8F7F1] text-[#F8F7F1] font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#F8F7F1] hover:text-[#123D2C] hover:shadow-md hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap border border-[#FAFAFA] text-[#FAFAFA] font-manrope font-semibold text-xs tracking-widest uppercase px-7 py-3.5 rounded-full transition-all duration-300 hover:bg-[#FAFAFA] hover:text-[#161618] hover:shadow-md hover:-translate-y-0.5;
   }
 
   .section-label {
-    @apply text-[#B28A42] font-manrope text-xs tracking-[0.25em] uppercase font-bold;
+    @apply text-[#CD1E27] font-manrope text-xs tracking-[0.25em] uppercase font-bold;
   }
 
   .section-title {
-    @apply font-cormorant text-4xl sm:text-5xl lg:text-6xl text-[#123D2C] font-normal leading-[1.15];
+    @apply font-cormorant text-4xl sm:text-5xl lg:text-6xl text-[#161618] font-normal leading-[1.15];
   }
 
   .section-title-light {
-    @apply font-cormorant text-4xl sm:text-5xl lg:text-6xl text-[#F8F7F1] font-normal leading-[1.15];
+    @apply font-cormorant text-4xl sm:text-5xl lg:text-6xl text-[#FAFAFA] font-normal leading-[1.15];
   }
 
   .section-body {
-    @apply font-manrope text-[#4A514B] text-base md:text-lg leading-relaxed font-light;
+    @apply font-manrope text-[#555358] text-base md:text-lg leading-relaxed font-light;
+  }
+
+  .gold-divider {
+    @apply w-12 h-0.5 bg-[#CD1E27];
   }
 
   .container-sanctuary {
@@ -93,12 +106,12 @@
   width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #EFEEE5;
+  background: #F3F0EF;
 }
 ::-webkit-scrollbar-thumb {
-  background: #A8B19A;
+  background: #C9BFC0;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #123D2C;
+  background: #CD1E27;
 }

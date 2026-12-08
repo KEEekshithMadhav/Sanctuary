@@ -11,16 +11,16 @@ export default function FinalCTA() {
   };
 
   return (
-    <section className="py-20 md:py-28 bg-[#EFEEE5]">
+    <section className="py-20 md:py-28 bg-[#F3F0EF]">
       <div className="container-sanctuary">
         <motion.div
           initial={{ opacity: 0, scale: 0.98 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="relative rounded-[3rem] overflow-hidden bg-[#123D2C] text-[#F8F7F1] p-10 sm:p-16 lg:p-20 shadow-2xl border-4 border-white"
+          className="relative rounded-[3rem] overflow-hidden bg-[#161618] text-[#FAFAFA] p-10 sm:p-16 lg:p-20 shadow-2xl border-4 border-white"
         >
-          {/* Background architectural image with deep green overlay */}
+          {/* Background architectural image with deep charcoal overlay */}
           <div className="absolute inset-0 z-0 overflow-hidden">
             <div className="relative w-full h-full">
               <Image
@@ -30,20 +30,20 @@ export default function FinalCTA() {
                 className="object-cover opacity-20 mix-blend-overlay"
               />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-r from-[#123D2C] via-[#123D2C]/90 to-[#0C3325]/85" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#161618] via-[#161618]/92 to-[#0B0B0D]/88" />
           </div>
 
           <div className="relative z-10 max-w-3xl">
-            <span className="font-manrope text-xs font-bold text-[#B28A42] tracking-[0.25em] uppercase block mb-4">
+            <span className="font-manrope text-xs font-bold text-[#E03A42] tracking-[0.25em] uppercase block mb-4">
               EMBARK ON ELEVATED LIVING
             </span>
 
-            <h2 className="font-cormorant text-4xl sm:text-5xl lg:text-6xl text-[#F8F7F1] font-normal leading-[1.1] mb-6">
+            <h2 className="font-cormorant text-4xl sm:text-5xl lg:text-6xl text-[#FAFAFA] font-normal leading-[1.1] mb-6">
               Your Future Begins at{" "}
-              <span className="italic text-[#B28A42]">Sanctuary.</span>
+              <span className="italic text-[#E03A42]">Sanctuary.</span>
             </h2>
 
-            <p className="font-manrope text-base sm:text-lg text-[#EFEEE5]/90 font-light leading-relaxed mb-10 max-w-2xl">
+            <p className="font-manrope text-base sm:text-lg text-[#F3F0EF]/90 font-light leading-relaxed mb-10 max-w-2xl">
               Discover the possibilities of owning a residential plot in Shankarpally. Connect with our dedicated sales advisors to explore live plot availability, schedule a personalized site tour, or receive complete pricing breakdowns.
             </p>
 
@@ -71,16 +71,16 @@ export default function FinalCTA() {
             <div className="pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 gap-6">
               {/* Primary Sales Desk */}
               <div className="flex items-center gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
-                <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-[#B28A42] flex-shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-[#E03A42] flex-shrink-0">
                   <Phone size={18} />
                 </div>
                 <div>
-                  <span className="font-manrope text-[10px] text-[#B28A42] font-bold block uppercase tracking-wider mb-0.5">
+                  <span className="font-manrope text-[10px] text-[#E03A42] font-bold block uppercase tracking-wider mb-0.5">
                     PRIMARY SALES DESK
                   </span>
                   <a
                     href="tel:+918501878585"
-                    className="font-manrope text-lg sm:text-xl font-bold tracking-wide text-white hover:text-[#B28A42] transition-colors block"
+                    className="font-manrope text-lg sm:text-xl font-bold tracking-wide text-white hover:text-[#E03A42] transition-colors block"
                   >
                     +91 8501878585
                   </a>
@@ -98,16 +98,16 @@ export default function FinalCTA() {
 
               {/* Secondary Contact */}
               <div className="flex items-center gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
-                <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-[#B28A42] flex-shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-[#E03A42] flex-shrink-0">
                   <Phone size={18} />
                 </div>
                 <div>
-                  <span className="font-manrope text-[10px] text-[#B28A42] font-bold block uppercase tracking-wider mb-0.5">
+                  <span className="font-manrope text-[10px] text-[#E03A42] font-bold block uppercase tracking-wider mb-0.5">
                     SECONDARY CONTACT
                   </span>
                   <a
                     href="tel:+919885858529"
-                    className="font-manrope text-lg sm:text-xl font-bold tracking-wide text-white hover:text-[#B28A42] transition-colors block"
+                    className="font-manrope text-lg sm:text-xl font-bold tracking-wide text-white hover:text-[#E03A42] transition-colors block"
                   >
                     +91 9885858529
                   </a>
