@@ -45,7 +45,7 @@ const DOCUMENTS: DocumentCard[] = [
     title: "Official Project E-Brochure",
     description: "Comprehensive marketing brochure outlining location highlights, connectivity, amenities, and development vision.",
     type: "Comprehensive Brochure",
-    path: "/documents/Sanctuary-E-Brochure.pdf",
+    path: "/documents/Nexhouz-Sanctuary-Brochure.pdf",
     badge: "OFFICIAL",
     badgeColor: "bg-[#161618] text-white",
   },

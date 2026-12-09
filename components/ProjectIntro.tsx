@@ -104,7 +104,7 @@ export default function ProjectIntro() {
                 <ArrowRight size={16} />
               </button>
               <a
-                href="/documents/Sanctuary-E-Brochure.pdf"
+                href="/documents/Nexhouz-Sanctuary-Brochure.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline"

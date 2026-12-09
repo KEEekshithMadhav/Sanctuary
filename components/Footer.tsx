@@ -179,7 +179,7 @@ export default function Footer() {
             <ul className="flex flex-col gap-2 font-manrope text-xs text-[#F3F0EF]/80">
               <li>
                 <a
-                  href="/documents/Sanctuary-E-Brochure.pdf"
+                  href="/documents/Nexhouz-Sanctuary-Brochure.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors"
