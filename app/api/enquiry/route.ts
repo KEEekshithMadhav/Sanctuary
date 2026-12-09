@@ -36,7 +36,30 @@ interface WyltoLeadPayload {
   preferredPlotSize: string;
   budgetRange: string;
   enquiryType: string;
+  message: string;
+}
+
+function cleanWebhookValue(raw: unknown): string {
+  if (typeof raw !== "string") return "";
+  const trimmed = raw.trim();
+  if (/^\$\{webhook\.body\.[^}]+\}$/i.test(trimmed)) {
+    return "";
+  }
+  return trimmed;
+}
+
+function buildWyltoCrmMessage(fields: {
+  preferredPlotSize: string;
+  budgetRange: string;
+  enquiryType: string;
   questionsOrRequirements: string;
+}): string {
+  return [
+    `Preferred Plot Size: ${fields.preferredPlotSize || "Not specified"}`,
+    `Budget Range: ${fields.budgetRange || "Not specified"}`,
+    `Enquiry Type: ${fields.enquiryType || "Not specified"}`,
+    `Questions / Requirements: ${fields.questionsOrRequirements || "None"}`,
+  ].join("\n");
 }
 
 interface CrmSyncResult {
@@ -177,24 +200,30 @@ async function saveToGoogleSheets(
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
+    if (!body || typeof body !== "object") {
+      return NextResponse.json(
+        { success: false, error: "Invalid request payload." },
+        { status: 400 }
+      );
+    }
 
-    const rawName = body.fullName || body.name || "";
-    const rawMobile = body.mobileNumber || body.mobile || "";
-    const rawEmail = body.emailAddress || body.email || "";
-    const rawPlotSize = body.preferredPlotSize || body.plotSize || "";
-    const rawBudget = body.budgetRange || body.budget || "";
-    const rawEnquiryType = body.enquiryType || "Price Enquiry";
-    const rawMessage = body.questionsOrRequirements || body.message || "";
+    const rawName = cleanWebhookValue(body.fullName || body.name);
+    const rawMobile = cleanWebhookValue(body.mobileNumber || body.phoneNumber || body.mobile);
+    const rawEmail = cleanWebhookValue(body.emailAddress || body.email);
+    const rawPlotSize = cleanWebhookValue(body.preferredPlotSize || body.plotSize);
+    const rawBudget = cleanWebhookValue(body.budgetRange || body.budget);
+    const rawEnquiryType = cleanWebhookValue(body.enquiryType) || "Price Enquiry";
+    const rawQuestions = cleanWebhookValue(body.questionsOrRequirements || body.message);
 
     // 1. Server-side validation
-    if (!rawName.trim()) {
+    if (!rawName) {
       return NextResponse.json(
         { success: false, error: "Please enter your full name." },
         { status: 400 }
       );
     }
 
-    if (!rawMobile.trim()) {
+    if (!rawMobile) {
       return NextResponse.json(
         { success: false, error: "Please enter your mobile number." },
         { status: 400 }
@@ -214,7 +243,7 @@ export async function POST(req: NextRequest) {
     }
 
     // Validate email format if provided
-    if (rawEmail.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rawEmail.trim())) {
+    if (rawEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rawEmail)) {
       return NextResponse.json(
         { success: false, error: "Please enter a valid email address." },
         { status: 400 }
@@ -222,22 +251,29 @@ export async function POST(req: NextRequest) {
     }
 
     const formattedPhoneNumber = `+91${mobileClean}`;
-    const trimmedName = rawName.trim();
-    const trimmedEmail = rawEmail.trim();
-    const trimmedPlotSize = rawPlotSize.trim();
-    const trimmedBudget = rawBudget.trim();
-    const trimmedEnquiryType = rawEnquiryType.trim();
-    const trimmedMessage = rawMessage.trim();
+    const trimmedName = rawName;
+    const trimmedEmail = rawEmail;
+    const trimmedPlotSize = rawPlotSize;
+    const trimmedBudget = rawBudget;
+    const trimmedEnquiryType = rawEnquiryType;
+    const trimmedQuestions = rawQuestions;
 
-    // 2. Send only the fields captured via Google Sheets to Wylto CRM
+    const crmMessage = buildWyltoCrmMessage({
+      preferredPlotSize: trimmedPlotSize,
+      budgetRange: trimmedBudget,
+      enquiryType: trimmedEnquiryType,
+      questionsOrRequirements: trimmedQuestions,
+    });
+
+    // 2. Send mapped enquiry fields + server-formatted CRM message to Wylto CRM
     const wyltoPayload: WyltoLeadPayload = {
       name: trimmedName,
       phoneNumber: formattedPhoneNumber,
       email: trimmedEmail,
-      preferredPlotSize: trimmedPlotSize,
-      budgetRange: trimmedBudget,
+      preferredPlotSize: trimmedPlotSize || "Not specified",
+      budgetRange: trimmedBudget || "Not specified",
       enquiryType: trimmedEnquiryType,
-      questionsOrRequirements: trimmedMessage,
+      message: crmMessage,
     };
 
     const wyltoWebhookUrl = process.env.WYLTO_WEBHOOK_URL ?? WYLTO_WEBHOOK_DEFAULT;
@@ -257,7 +293,7 @@ export async function POST(req: NextRequest) {
       preferredPlotSize: trimmedPlotSize,
       budgetRange: trimmedBudget,
       enquiryType: trimmedEnquiryType,
-      questionsOrRequirements: trimmedMessage,
+      questionsOrRequirements: trimmedQuestions,
       crmSyncStatus: crmResult.status,
       crm_sync_status: crmResult.status,
       "CRM Sync Status": crmResult.status,
@@ -268,7 +304,7 @@ export async function POST(req: NextRequest) {
       email: trimmedEmail,
       plotSize: trimmedPlotSize,
       budget: trimmedBudget,
-      message: trimmedMessage,
+      message: trimmedQuestions,
       project: body.project || "NEXHOUZ Sanctuary",
       source: body.source || "Website Enquiry Desk",
       timestamp: new Date().toISOString(),
