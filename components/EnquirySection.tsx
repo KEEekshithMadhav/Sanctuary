@@ -108,7 +108,7 @@ export default function EnquirySection() {
       if (!response.ok || !result?.success) {
         throw new Error(
           result?.error ||
-          "Could not save enquiry to Google Sheets. Please contact our desk directly via Call or WhatsApp."
+          "Could not submit your enquiry. Please contact our desk directly via Call or WhatsApp."
         );
       }
 

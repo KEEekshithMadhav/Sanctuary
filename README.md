@@ -85,8 +85,15 @@ Create `.env.local` with:
 # Google Sheets lead capture webhook (from Google Apps Script)
 GOOGLE_SHEETS_WEBHOOK_URL=https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec
 
+# Wylto CRM webhook URL (leads are forwarded alongside Google Sheets backup)
+WYLTO_WEBHOOK_URL=https://server.wylto.com/webhook/QHbmEgwEMVuU5dKAYf
+
 # Add any other integrations below
 ```
+
+## CRM & Google Sheets Lead Sync
+
+Enquiries submitted via `/api/enquiry` sync independently to **Wylto CRM** and **Google Sheets** (as the persistent lead backup) with a `CRM Sync Status` (`SUCCESS`, `FAILED`, or `PENDING`) column. See [`docs/google-apps-script.gs`](docs/google-apps-script.gs) for the 10-column Google Apps Script template (Columns A–J).
 
 ---
 
