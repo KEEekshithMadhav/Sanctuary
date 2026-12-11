@@ -292,7 +292,7 @@ export default function MasterPlan() {
               <ArrowRight size={15} />
             </button>
             <a
-              href="/documents/Sanctuary_Julkal_Available_List_20112026.pdf"
+              href="/documents/Sanctuary_Julkal_Available_List_NEXHOUZ_CLEAN.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline-forest"

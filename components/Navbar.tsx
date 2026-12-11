@@ -63,9 +63,14 @@ export default function Navbar() {
                 className="h-8 xl:h-9 w-auto object-contain transition-transform group-hover:scale-105"
               />
               <div className="h-5 w-px bg-[#D6CECE] shrink-0" />
-              <span className="font-manrope text-[#CD1E27] text-[10px] tracking-[0.24em] xl:tracking-[0.28em] uppercase font-bold">
-                SANCTUARY
-              </span>
+              <Image
+                src="/images/logo/sanctuary-logo.png"
+                alt="Sanctuary Logo"
+                width={112}
+                height={40}
+                priority
+                className="h-6 sm:h-7 xl:h-8 w-auto object-contain transition-transform group-hover:scale-105 shrink-0"
+              />
             </Link>
 
             {/* Desktop Navigation Links */}

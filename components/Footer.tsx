@@ -41,9 +41,13 @@ export default function Footer() {
                 className="h-11 w-auto object-contain"
               />
               <div className="h-7 w-px bg-white/20" />
-              <span className="font-manrope text-[#CD1E27] text-[11px] tracking-[0.35em] uppercase font-bold block">
-                SANCTUARY
-              </span>
+              <Image
+                src="/images/logo/sanctuary-logo-light.png"
+                alt="Sanctuary Logo"
+                width={126}
+                height={45}
+                className="h-8 sm:h-9 w-auto object-contain shrink-0"
+              />
             </div>
 
             <p className="font-cormorant text-xl text-[#E03A42] italic mb-4">

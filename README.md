@@ -60,7 +60,7 @@ public/
     Nexhouz-Sanctuary-Brochure.pdf
     Sanctuary-RERA-Certificate-P01100010026.pdf
     BPO1_010327_LO_HMDA_2691_SKP_2024.pdf
-    Sanctuary_Julkal_Available_List_20112026.pdf
+    Sanctuary_Julkal_Available_List_NEXHOUZ_CLEAN.pdf
   logo/               – Project logo files
 ```
 

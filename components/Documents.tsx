@@ -53,7 +53,7 @@ const DOCUMENTS: DocumentCard[] = [
     title: "Plot Layout Availability Schedule",
     description: "Reference inventory schedule depicting plot sectors, dimensions, and zoning for reference.",
     type: "Inventory Reference",
-    path: "/documents/Sanctuary_Julkal_Available_List_20112026.pdf",
+    path: "/documents/Sanctuary_Julkal_Available_List_NEXHOUZ_CLEAN.pdf",
     badge: "DATED INVENTORY",
     badgeColor: "bg-[#F3F0EF] text-[#1F1F23]",
     note: "Dated document for layout reference. Contact sales team for current live availability.",
